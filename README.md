@@ -18,7 +18,7 @@ A plugin for controlled skill iteration inside DeepSeek Harness. Compare baselin
 
 `TypeScript` `Agent skills` `Evaluation` `Versioning`
 
-[Workflow](https://github.com/B1ackB/DeepSeek-RSI#workflow) · [Architecture](https://github.com/B1ackB/DeepSeek-RSI/blob/main/ARCHITECTURE.md)
+[Workflow](https://github.com/B1ackB/DeepSeek-RSI#workflow) · [Architecture](https://github.com/B1ackB/DeepSeek-RSI#architecture)
 
 #### [Mastra retry cleanup reproduction](https://github.com/B1ackB/mastra-fetch-retry-repro)
 A minimal reproduction of discarded HTTP response bodies remaining open during retries. Tests the unchanged, pinned upstream helper and includes a cancellation control and response-ownership checks.
